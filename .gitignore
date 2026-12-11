@@ -1,0 +1,8 @@
+.env
+*.json.key
+hashscope-*.json
+cloud_sql_proxy
+proxy.log
+tweets-data/
+.ipynb_checkpoints/
+__pycache__/
